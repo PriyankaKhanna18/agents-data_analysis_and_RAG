@@ -27,8 +27,8 @@ For the design decisions behind these agents, see [ARCHITECTURE.md](ARCHITECTURE
 
 ```bash
 # 1. Clone
-git clone <your-repo-url>
-cd <repo-folder>
+git clone https://github.com/PriyankaKhanna18/agents-data_analysis_and_RAG.git
+cd agents-data_analysis_and_RAG
 
 # 2. Create a virtual environment
 python3 -m venv .venv
@@ -57,7 +57,6 @@ LANGSMITH_TRACING=false       # set to true once you add a LangSmith key
 | `LANGSMITH_API_KEY` | optional | Tracing, LangGraph Studio |
 | `LANGSMITH_TRACING` | optional | Turns LangSmith tracing on or off |
 | `CHART_BASE_URL` | optional | Base URL for chart images in Studio. Defaults to `http://127.0.0.1:2024` |
-| `ANTHROPIC_API_KEY`, `GROQ_API_KEY` | no | Only the experimental scratch scripts |
 
 ---
 
@@ -118,8 +117,6 @@ Output files are written to `analysis_workspace/` (Data Analyst) and `agent_work
 ├── README.md
 └── ARCHITECTURE.md
 ```
-
-Scratch files from the labs (`Test-agent.py`, `Data Analyis Agent using Langchain.py`, `Data Analysis Agent using Langchain.txt`) are early experiments. They are not part of the runnable project and are not maintained.
 
 ### What's not committed
 
